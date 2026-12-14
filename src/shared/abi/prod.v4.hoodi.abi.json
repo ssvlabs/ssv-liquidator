@@ -1,7 +1,7 @@
 {
-  "contractAddress": "0x58410Bef803ECd7E63B23664C586A6DB72DAf59c",
+  "contractAddress": "0x80b1D93D1b27d0C2f6Bf11F8A29337537De575d2",
   "tokenAddress": "0x9F5d4Ec84fC4785788aB44F9de973cF34F7A038e",
-  "genesisBlock": 1065,
+  "genesisBlock": 4186799,
   "abi": [
   {
     "inputs": [],
